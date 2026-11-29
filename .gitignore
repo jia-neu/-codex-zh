@@ -1,0 +1,11 @@
+node_modules/
+.npm-cache/
+dist/
+coverage/
+.env*
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
+.codex/
+.claude/

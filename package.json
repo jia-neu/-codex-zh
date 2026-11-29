@@ -1,0 +1,21 @@
+{
+  "name": "codex-zh-local",
+  "version": "0.1.0",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "codex-zh": "bin/codex-zh.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "test:windows": "node scripts/windows-smoke.js"
+  },
+  "dependencies": {
+    "node-pty": "^1.1.0",
+    "string-width": "^7.2.0"
+  }
+}
